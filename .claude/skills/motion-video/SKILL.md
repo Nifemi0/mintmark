@@ -13,11 +13,11 @@ Sight and sound are the only two channels; sound is half of what makes a video f
 
 1. **Pick and map the track before designing.** Choose the real music track first, detect its tempo and mark its accents (downbeats, hits, drops, risers). Set `FILM_BPM`/`DURATION` from the track and place every major visual arrival on a confirmed accent.
 2. **Earn every SFX.** Each sound needs a visible cause on screen: audible typing when text types, a single click when a cursor lands, a real impact on a collision. If you can't point to what caused the sound, cut it. `scan.mjs` gives the frame-exact causes.
-3. **Real sound packs, not synthesized audio.** Never invent sound effects or music from oscillators and noise; it sounds fake and gives the video away. `score.py` and `sfx.py` are placeholders for timing only. Use real recordings:
+3. **Real sound packs, not synthesized audio.** Never invent sound effects or music from oscillators and noise; it sounds fake and gives the video away. `score.py`, `sfx.py` and `mix.py` are synthesized placeholders for timing only; the real pipeline is `make-music.py` -> `sfx_real.py` -> `mix_real.py`, using the CC0 sample library in `media/motion-kit/sounds/` (typing keys, ticks, clicks, pops, thuds, hits, stamps) and a real track. Add more with `fs_search.py` / `fetch_lib.py`. Use real recordings:
    - [Sonniss GDC Game Audio Bundles](https://sonniss.com/gameaudiogdc): studio-grade royalty-free WAVs (impacts, foley, cinematic hits).
    - [Pixabay Sound Effects](https://pixabay.com/sound-effects/): clean royalty-free UI clicks, typing, pops, modern motion SFX. Pixabay Music for tracks.
    - [Freesound.org](https://freesound.org/): 700k+ real recordings; filter to CC0 for commercial use with no attribution.
-   Pixabay and Sonniss block automated downloads, so the user downloads those and uploads them. Freesound works through its API with the user's API key (`Authorization: Token …`). Keep a `sounds/` folder with each file's source URL and license in `sounds/LICENSES.md`.
+   Pixabay and Sonniss block automated downloads, so the user downloads those and uploads them. Freesound works through its API: ask for the user's API key with `request_credential` for host freesound.org (prefix `Token`; never ask them to paste it in chat), then `curl` without adding the header yourself. Only the compressed previews are downloadable this way; originals need OAuth2. Keep a `sounds/` folder with each file's source URL and license in `sounds/LICENSES.md`.
 4. **Mix like a studio.** Music bed, then SFX with small per-hit variation (pitch ±3%, gain ±2 dB, pick from 3-5 takes so repeats don't sound robotic), then a master chain (EQ, gentle bus compression, limiter) to -14 LUFS.
 
 ## Steps
@@ -47,3 +47,6 @@ Sight and sound are the only two channels; sound is half of what makes a video f
 - Text drawn into a three.js texture reads mirrored on back faces: use `Ribbon`, which flips the back print.
 - `paint()` cue keys must not include animated values, or every frame logs a new marker.
 - With 2-subframe motion blur, very fast zooms show as a double image. Slow the move or accept it; 4 subframes doubles render time again.
+
+- **Music choice:** the user picks by ear. Send 3 short candidates (CC0, ~100 BPM, 55 s+, no vocals) and wait. Measure structure with a proper energy plot (`librosa` rms with a 0.5 s window; do not sample single frames), find the drop, and place it on a major picture beat.
+- **Loudness:** converge to -14 LUFS measured after the limiter; rubberband can overshoot, so export stretched audio as 32-bit float and leave 6 dB headroom.

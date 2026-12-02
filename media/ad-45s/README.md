@@ -12,8 +12,8 @@ The ad tells the story of proving share ownership: the 1606 Amsterdam share, Edi
 - `gl3d.js`: three.js tapes and cards.
 - `score.py`: original score, synthesized (numpy/scipy), one continuous track.
 - `scan.mjs` → `cues.json`: renders the timeline at 240 Hz and logs every typed letter, odometer tick, marker stroke and engraving.
-- `sfx.py`: sound design built from `cues.json` plus hand-placed hits (cards, stamps, seal, glitches, tape, keys).
-- `mix.py`: music + sound design with light ducking → `final_mix.wav`.
+- `sfx_real.py` (current) and `sfx.py` (old synthesized version, kept as reference only): sound design. `sfx_real.py` maps `cues.json` plus placed events to real recordings in `sounds/`; every sound has an on-screen cause (noted in the code).
+- `mix_real.py` (current): real music + sound bus, glue compression, room, converges to -14 LUFS. `make-music.py` stretches the chosen track to the film tempo and aligns its drop. `fs_search.py` / `fetch_lib.py` search and pull CC0 sounds from the Freesound API.
 - `assets/`: public-domain archive images from Wikimedia Commons (VOC share 1606, Edison stock ticker / NMAH, NYSE floor), turned into duotones by `prep.py`, plus the site's logos.
 
 Render (serve this folder over HTTP first, e.g. `python3 -m http.server 8765`):
