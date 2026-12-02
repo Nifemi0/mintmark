@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T23:58:08.317Z",
+  "baseline": {
+    "since": "2026-11-30T17:02:02.326Z",
+    "kind": "previous_report",
+    "previousReport": "2026-11-30"
+  },
+  "catalogSnapshotAt": "2026-11-30T17:03:41.326Z",
+  "bstockSource": "binance_rwa",
+  "headline": "1 resumed.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 1,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1420,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 1
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+      "symbol": "JAAAx",
+      "ticker": "JAAA",
+      "halted": false
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
