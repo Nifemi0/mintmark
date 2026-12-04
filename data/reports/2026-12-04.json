@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:01:50.060Z",
+  "baseline": {
+    "since": "2026-12-03T05:10:31.460Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-03"
+  },
+  "catalogSnapshotAt": "2026-12-03T05:11:42.404Z",
+  "bstockSource": "binance_rwa",
+  "headline": "1 resumed.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 1,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1420,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 1
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0x7c7445a40926152b8d24abdb9020e219d3d3380a",
+      "symbol": "SATAx",
+      "ticker": "SATA",
+      "halted": false
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
