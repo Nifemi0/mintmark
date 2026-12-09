@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T19:03:28.915Z",
+  "baseline": {
+    "since": "2026-12-08T16:50:01.122Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-08"
+  },
+  "catalogSnapshotAt": "2026-12-08T16:51:41.375Z",
+  "bstockSource": "binance_rwa",
+  "headline": "19 new tokens, 1 token no longer listed.",
+  "summary": {
+    "added": 19,
+    "removed": 1,
+    "changed": 0,
+    "halts": 0,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1438,
+        "added": 19,
+        "removed": 1
+      }
+    },
+    "pendingReview": {
+      "added": 19,
+      "removed": 1,
+      "changed": 0,
+      "halts": 0
+    }
+  },
+  "added": [
+    {
+      "provider": "xstock",
+      "address": "0xc315e5ca6c58fbb321401c7c6b223dcc1c8b14a2",
+      "symbol": "BAOSx",
+      "ticker": "BAOS",
+      "name": "Baosheng Media xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "BAOSx",
+        "name": "Baosheng Media xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x6c9f6748fd4d88d005343088f41b4619598c6fa2",
+      "symbol": "BF.Bx",
+      "ticker": "BF.B",
+      "name": "Brown-Forman xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "BF.Bx",
+        "name": "Brown-Forman xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x2289ff0fe969e8b2c1c4635a8e57e71f3ba4f11e",
+      "symbol": "CAVAx",
+      "ticker": "CAVA",
+      "name": "Cava xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "CAVAx",
+        "name": "Cava xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x0e7137bbe9c5f9f98412741d4489313d0784fe52",
+      "symbol": "EWJx",
+      "ticker": "EWJ",
+      "name": "iShares MSCI Japan ETF xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "EWJx",
+        "name": "iShares MSCI Japan ETF xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0xc8b54f22f3d532e662fbbe9df37bc67d0397af1a",
+      "symbol": "JDx",
+      "ticker": "JD",
+      "name": "JD.com xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "JDx",
+        "name": "JD.com xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x5b8113fbf210ad8f2db8686522de75dc2460831d",
+      "symbol": "KVYOx",
+      "ticker": "KVYO",
+      "name": "Klaviyo xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "KVYOx",
+        "name": "Klaviyo xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x7d4be24d0abd9c82081137ef6cd69e655db87382",
+      "symbol": "LUNRx",
+      "ticker": "LUNR",
+      "name": "Intuitive Machines xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "LUNRx",
+        "name": "Intuitive Machines xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0xe071656931eca6621ef18a1c07aab767cfa0e5ee",
+      "symbol": "LYTEx",
+      "ticker": "LYTE",
+      "name": "Roundhill Photonics & Optics ETF xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "LYTEx",
+        "name": "Roundhill Photonics & Optics ETF xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x30bf43e7e0f3132dfed6f719cd74bb2a7b8d7074",
+      "symbol": "MRPx",
+      "ticker": "MRP",
+      "name": "Millrose Properties xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "MRPx",
+        "name": "Millrose Properties xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x0d0a9881f86ea843843fb4e71d71e3e5c2776586",
+      "symbol": "NVTx",
+      "ticker": "NVT",
+      "name": "nVent Electric xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "NVTx",
+        "name": "nVent Electric xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x98c69aa3022c6755ff62eb70f91a8f33eec6dffa",
+      "symbol": "NXTx",
+      "ticker": "NXT",
+      "name": "Nextpower xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "NXTx",
+        "name": "Nextpower xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x3fe783b3e3edf6dfd6d8126af38f5c7f675d9cbc",
+      "symbol": "OSCRx",
+      "ticker": "OSCR",
+      "name": "Oscar Health xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "OSCRx",
+        "name": "Oscar Health xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x41580e51c15a558ce8bb71d5e3e625d7b28febd3",
+      "symbol": "PHMx",
+      "ticker": "PHM",
+      "name": "PulteGroup xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "PHMx",
+        "name": "PulteGroup xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x9c1ca216196e7044c61245671d5e8960420c5ed7",
+      "symbol": "PURRx",
+      "ticker": "PURR",
+      "name": "Hyperliquid Strategies xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "PURRx",
+        "name": "Hyperliquid Strategies xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0xd3f90f9f3c67052578508ec08da683f4332a7c3c",
+      "symbol": "SHOPx",
+      "ticker": "SHOP",
+      "name": "Shopify xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "SHOPx",
+        "name": "Shopify xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x2d2a68556021102f2d5d7ac207741fa8b084ecf2",
+      "symbol": "SIMOx",
+      "ticker": "SIMO",
+      "name": "Silicon Motion Technology xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "SIMOx",
+        "name": "Silicon Motion Technology xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0xd2f2243031c07d20faaee3a4f67adc355e1e14c7",
+      "symbol": "TMFx",
+      "ticker": "TMF",
+      "name": "Direxion Daily 20 Year Treasury Bull 3X ETF xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "TMFx",
+        "name": "Direxion Daily 20 Year Treasury Bull 3X ETF xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0xd0c879c544159207cdcab7f1c539ef3bbb90eab0",
+      "symbol": "TSEMx",
+      "ticker": "TSEM",
+      "name": "Tower Semiconductor xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "TSEMx",
+        "name": "Tower Semiconductor xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x9cbbf0c7bfbfe4c1daa646ad1ec306ab9f46ac98",
+      "symbol": "TSLLx",
+      "ticker": "TSLL",
+      "name": "Direxion Daily TSLA Bull 2X Shares xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "TSLLx",
+        "name": "Direxion Daily TSLA Bull 2X Shares xStock"
+      }
+    }
+  ],
+  "removed": [
+    {
+      "provider": "xstock",
+      "address": "0x716e60e6c3daf2bf6d13a2e3d25d3409a22f1ad3",
+      "symbol": "GNTXx",
+      "ticker": "GNTX",
+      "name": "Gentex xStock",
+      "halted": false
+    }
+  ],
+  "changed": [],
+  "halts": [],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}

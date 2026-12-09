@@ -2,6 +2,19 @@
   "schemaVersion": 1,
   "reports": [
     {
+      "date": "2026-12-09",
+      "generatedAt": "2026-12-09T19:03:28.915Z",
+      "headline": "19 new tokens, 1 token no longer listed.",
+      "summary": {
+        "added": 19,
+        "removed": 1,
+        "changed": 0,
+        "halts": 0,
+        "spot": 0,
+        "bstockCandidates": 0
+      }
+    },
+    {
       "date": "2026-12-08",
       "generatedAt": "2026-12-08T16:50:01.122Z",
       "headline": "No upstream changes since the last report.",
