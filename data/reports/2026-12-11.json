@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T22:03:59.885Z",
+  "baseline": {
+    "since": "2026-12-10T20:57:51.689Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-10"
+  },
+  "catalogSnapshotAt": "2026-12-08T16:51:41.375Z",
+  "bstockSource": "binance_rwa",
+  "headline": "No upstream changes since the last report.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 0,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1438,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 19,
+      "removed": 1,
+      "changed": 0,
+      "halts": 0
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
