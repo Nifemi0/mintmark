@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T20:00:10.444Z",
+  "baseline": {
+    "since": "2026-12-12T20:50:24.628Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-12"
+  },
+  "catalogSnapshotAt": "2026-12-08T16:51:41.375Z",
+  "bstockSource": "binance_rwa",
+  "headline": "1 resumed.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 1,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1438,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 19,
+      "removed": 1,
+      "changed": 0,
+      "halts": 0
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0xb8004fd562bdd80f515a9e9d439f7804041a9bd4",
+      "symbol": "WRBx",
+      "ticker": "WRB",
+      "halted": false
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
