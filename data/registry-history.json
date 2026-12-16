@@ -187530,6 +187530,1626 @@
           }
         }
       ]
+    },
+    "56:0x9030b27525e8eddb2ace47340a11c1f5b9bb77d7": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x9030b27525e8eddb2ace47340a11c1f5b9bb77d7"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "SWx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Smurfit WestRock xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "SW"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Smurfit WestRock"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x9030b27525e8eddb2ace47340a11c1f5b9bb77d7"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/SWx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x9030b27525e8eddb2ace47340a11c1f5b9bb77d7",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "SWx",
+            "tokenName": "Smurfit WestRock xStock",
+            "underlyingTicker": "SW",
+            "companyName": "Smurfit WestRock",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x9030b27525e8eddb2ace47340a11c1f5b9bb77d7",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/SWx"
+          }
+        }
+      ]
+    },
+    "56:0x6c9f6748fd4d88d005343088f41b4619598c6fa2": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x6c9f6748fd4d88d005343088f41b4619598c6fa2"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "BF.Bx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Brown-Forman xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "BF.B"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Brown-Forman"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x6c9f6748fd4d88d005343088f41b4619598c6fa2"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/BF.Bx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x6c9f6748fd4d88d005343088f41b4619598c6fa2",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "BF.Bx",
+            "tokenName": "Brown-Forman xStock",
+            "underlyingTicker": "BF.B",
+            "companyName": "Brown-Forman",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x6c9f6748fd4d88d005343088f41b4619598c6fa2",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/BF.Bx"
+          }
+        }
+      ]
+    },
+    "56:0x41580e51c15a558ce8bb71d5e3e625d7b28febd3": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x41580e51c15a558ce8bb71d5e3e625d7b28febd3"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "PHMx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "PulteGroup xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "PHM"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "PulteGroup"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x41580e51c15a558ce8bb71d5e3e625d7b28febd3"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/PHMx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x41580e51c15a558ce8bb71d5e3e625d7b28febd3",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "PHMx",
+            "tokenName": "PulteGroup xStock",
+            "underlyingTicker": "PHM",
+            "companyName": "PulteGroup",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x41580e51c15a558ce8bb71d5e3e625d7b28febd3",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/PHMx"
+          }
+        }
+      ]
+    },
+    "56:0x3fe783b3e3edf6dfd6d8126af38f5c7f675d9cbc": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x3fe783b3e3edf6dfd6d8126af38f5c7f675d9cbc"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "OSCRx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Oscar Health xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "OSCR"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Oscar Health"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x3fe783b3e3edf6dfd6d8126af38f5c7f675d9cbc"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/OSCRx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x3fe783b3e3edf6dfd6d8126af38f5c7f675d9cbc",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "OSCRx",
+            "tokenName": "Oscar Health xStock",
+            "underlyingTicker": "OSCR",
+            "companyName": "Oscar Health",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x3fe783b3e3edf6dfd6d8126af38f5c7f675d9cbc",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/OSCRx"
+          }
+        }
+      ]
+    },
+    "56:0x9cbbf0c7bfbfe4c1daa646ad1ec306ab9f46ac98": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x9cbbf0c7bfbfe4c1daa646ad1ec306ab9f46ac98"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "TSLLx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Direxion Daily TSLA Bull 2X Shares xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "TSLL"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Direxion Daily TSLA Bull 2X Shares"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x9cbbf0c7bfbfe4c1daa646ad1ec306ab9f46ac98"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/TSLLx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x9cbbf0c7bfbfe4c1daa646ad1ec306ab9f46ac98",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "TSLLx",
+            "tokenName": "Direxion Daily TSLA Bull 2X Shares xStock",
+            "underlyingTicker": "TSLL",
+            "companyName": "Direxion Daily TSLA Bull 2X Shares",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x9cbbf0c7bfbfe4c1daa646ad1ec306ab9f46ac98",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/TSLLx"
+          }
+        }
+      ]
+    },
+    "56:0xd0c879c544159207cdcab7f1c539ef3bbb90eab0": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0xd0c879c544159207cdcab7f1c539ef3bbb90eab0"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "TSEMx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Tower Semiconductor xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "TSEM"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Tower Semiconductor"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0xd0c879c544159207cdcab7f1c539ef3bbb90eab0"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/TSEMx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0xd0c879c544159207cdcab7f1c539ef3bbb90eab0",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "TSEMx",
+            "tokenName": "Tower Semiconductor xStock",
+            "underlyingTicker": "TSEM",
+            "companyName": "Tower Semiconductor",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0xd0c879c544159207cdcab7f1c539ef3bbb90eab0",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/TSEMx"
+          }
+        }
+      ]
+    },
+    "56:0x98c69aa3022c6755ff62eb70f91a8f33eec6dffa": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x98c69aa3022c6755ff62eb70f91a8f33eec6dffa"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "NXTx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Nextpower xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "NXT"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Nextpower"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x98c69aa3022c6755ff62eb70f91a8f33eec6dffa"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/NXTx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x98c69aa3022c6755ff62eb70f91a8f33eec6dffa",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "NXTx",
+            "tokenName": "Nextpower xStock",
+            "underlyingTicker": "NXT",
+            "companyName": "Nextpower",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x98c69aa3022c6755ff62eb70f91a8f33eec6dffa",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/NXTx"
+          }
+        }
+      ]
+    },
+    "56:0x9c1ca216196e7044c61245671d5e8960420c5ed7": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x9c1ca216196e7044c61245671d5e8960420c5ed7"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "PURRx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Hyperliquid Strategies xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "PURR"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Hyperliquid Strategies"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x9c1ca216196e7044c61245671d5e8960420c5ed7"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/PURRx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x9c1ca216196e7044c61245671d5e8960420c5ed7",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "PURRx",
+            "tokenName": "Hyperliquid Strategies xStock",
+            "underlyingTicker": "PURR",
+            "companyName": "Hyperliquid Strategies",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x9c1ca216196e7044c61245671d5e8960420c5ed7",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/PURRx"
+          }
+        }
+      ]
+    },
+    "56:0xe071656931eca6621ef18a1c07aab767cfa0e5ee": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0xe071656931eca6621ef18a1c07aab767cfa0e5ee"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "LYTEx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Roundhill Photonics & Optics ETF xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "LYTE"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Roundhill Photonics & Optics ETF"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "ETF"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0xe071656931eca6621ef18a1c07aab767cfa0e5ee"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/LYTEx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0xe071656931eca6621ef18a1c07aab767cfa0e5ee",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "LYTEx",
+            "tokenName": "Roundhill Photonics & Optics ETF xStock",
+            "underlyingTicker": "LYTE",
+            "companyName": "Roundhill Photonics & Optics ETF",
+            "assetType": "ETF",
+            "explorerUrl": "https://bscscan.com/token/0xe071656931eca6621ef18a1c07aab767cfa0e5ee",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/LYTEx"
+          }
+        }
+      ]
+    },
+    "56:0x30bf43e7e0f3132dfed6f719cd74bb2a7b8d7074": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x30bf43e7e0f3132dfed6f719cd74bb2a7b8d7074"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "MRPx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Millrose Properties xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "MRP"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Millrose Properties"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x30bf43e7e0f3132dfed6f719cd74bb2a7b8d7074"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/MRPx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x30bf43e7e0f3132dfed6f719cd74bb2a7b8d7074",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "MRPx",
+            "tokenName": "Millrose Properties xStock",
+            "underlyingTicker": "MRP",
+            "companyName": "Millrose Properties",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x30bf43e7e0f3132dfed6f719cd74bb2a7b8d7074",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/MRPx"
+          }
+        }
+      ]
+    },
+    "56:0x5b8113fbf210ad8f2db8686522de75dc2460831d": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x5b8113fbf210ad8f2db8686522de75dc2460831d"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "KVYOx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Klaviyo xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "KVYO"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Klaviyo"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x5b8113fbf210ad8f2db8686522de75dc2460831d"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/KVYOx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x5b8113fbf210ad8f2db8686522de75dc2460831d",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "KVYOx",
+            "tokenName": "Klaviyo xStock",
+            "underlyingTicker": "KVYO",
+            "companyName": "Klaviyo",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x5b8113fbf210ad8f2db8686522de75dc2460831d",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/KVYOx"
+          }
+        }
+      ]
+    },
+    "56:0x2d2a68556021102f2d5d7ac207741fa8b084ecf2": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x2d2a68556021102f2d5d7ac207741fa8b084ecf2"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "SIMOx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Silicon Motion Technology xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "SIMO"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Silicon Motion Technology"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x2d2a68556021102f2d5d7ac207741fa8b084ecf2"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/SIMOx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x2d2a68556021102f2d5d7ac207741fa8b084ecf2",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "SIMOx",
+            "tokenName": "Silicon Motion Technology xStock",
+            "underlyingTicker": "SIMO",
+            "companyName": "Silicon Motion Technology",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x2d2a68556021102f2d5d7ac207741fa8b084ecf2",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/SIMOx"
+          }
+        }
+      ]
+    },
+    "56:0x0d0a9881f86ea843843fb4e71d71e3e5c2776586": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x0d0a9881f86ea843843fb4e71d71e3e5c2776586"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "NVTx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "nVent Electric xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "NVT"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "nVent Electric"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x0d0a9881f86ea843843fb4e71d71e3e5c2776586"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/NVTx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x0d0a9881f86ea843843fb4e71d71e3e5c2776586",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "NVTx",
+            "tokenName": "nVent Electric xStock",
+            "underlyingTicker": "NVT",
+            "companyName": "nVent Electric",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x0d0a9881f86ea843843fb4e71d71e3e5c2776586",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/NVTx"
+          }
+        }
+      ]
+    },
+    "56:0x0e7137bbe9c5f9f98412741d4489313d0784fe52": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x0e7137bbe9c5f9f98412741d4489313d0784fe52"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "EWJx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "iShares MSCI Japan ETF xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "EWJ"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "iShares MSCI Japan ETF"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "ETF"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x0e7137bbe9c5f9f98412741d4489313d0784fe52"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/EWJx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x0e7137bbe9c5f9f98412741d4489313d0784fe52",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "EWJx",
+            "tokenName": "iShares MSCI Japan ETF xStock",
+            "underlyingTicker": "EWJ",
+            "companyName": "iShares MSCI Japan ETF",
+            "assetType": "ETF",
+            "explorerUrl": "https://bscscan.com/token/0x0e7137bbe9c5f9f98412741d4489313d0784fe52",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/EWJx"
+          }
+        }
+      ]
+    },
+    "56:0xd2f2243031c07d20faaee3a4f67adc355e1e14c7": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0xd2f2243031c07d20faaee3a4f67adc355e1e14c7"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "TMFx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Direxion Daily 20 Year Treasury Bull 3X ETF xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "TMF"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Direxion Daily 20 Year Treasury Bull 3X ETF"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "ETF"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0xd2f2243031c07d20faaee3a4f67adc355e1e14c7"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/TMFx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0xd2f2243031c07d20faaee3a4f67adc355e1e14c7",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "TMFx",
+            "tokenName": "Direxion Daily 20 Year Treasury Bull 3X ETF xStock",
+            "underlyingTicker": "TMF",
+            "companyName": "Direxion Daily 20 Year Treasury Bull 3X ETF",
+            "assetType": "ETF",
+            "explorerUrl": "https://bscscan.com/token/0xd2f2243031c07d20faaee3a4f67adc355e1e14c7",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/TMFx"
+          }
+        }
+      ]
+    },
+    "56:0xd3f90f9f3c67052578508ec08da683f4332a7c3c": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0xd3f90f9f3c67052578508ec08da683f4332a7c3c"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "SHOPx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Shopify xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "SHOP"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Shopify"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0xd3f90f9f3c67052578508ec08da683f4332a7c3c"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/SHOPx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0xd3f90f9f3c67052578508ec08da683f4332a7c3c",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "SHOPx",
+            "tokenName": "Shopify xStock",
+            "underlyingTicker": "SHOP",
+            "companyName": "Shopify",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0xd3f90f9f3c67052578508ec08da683f4332a7c3c",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/SHOPx"
+          }
+        }
+      ]
+    },
+    "56:0xc8b54f22f3d532e662fbbe9df37bc67d0397af1a": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0xc8b54f22f3d532e662fbbe9df37bc67d0397af1a"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "JDx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "JD.com xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "JD"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "JD.com"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0xc8b54f22f3d532e662fbbe9df37bc67d0397af1a"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/JDx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0xc8b54f22f3d532e662fbbe9df37bc67d0397af1a",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "JDx",
+            "tokenName": "JD.com xStock",
+            "underlyingTicker": "JD",
+            "companyName": "JD.com",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0xc8b54f22f3d532e662fbbe9df37bc67d0397af1a",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/JDx"
+          }
+        }
+      ]
+    },
+    "56:0x7d4be24d0abd9c82081137ef6cd69e655db87382": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x7d4be24d0abd9c82081137ef6cd69e655db87382"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "LUNRx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Intuitive Machines xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "LUNR"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Intuitive Machines"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x7d4be24d0abd9c82081137ef6cd69e655db87382"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/LUNRx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x7d4be24d0abd9c82081137ef6cd69e655db87382",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "LUNRx",
+            "tokenName": "Intuitive Machines xStock",
+            "underlyingTicker": "LUNR",
+            "companyName": "Intuitive Machines",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x7d4be24d0abd9c82081137ef6cd69e655db87382",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/LUNRx"
+          }
+        }
+      ]
+    },
+    "56:0x2289ff0fe969e8b2c1c4635a8e57e71f3ba4f11e": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x2289ff0fe969e8b2c1c4635a8e57e71f3ba4f11e"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "CAVAx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Cava xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "CAVA"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Cava"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x2289ff0fe969e8b2c1c4635a8e57e71f3ba4f11e"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/CAVAx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x2289ff0fe969e8b2c1c4635a8e57e71f3ba4f11e",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "CAVAx",
+            "tokenName": "Cava xStock",
+            "underlyingTicker": "CAVA",
+            "companyName": "Cava",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x2289ff0fe969e8b2c1c4635a8e57e71f3ba4f11e",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/CAVAx"
+          }
+        }
+      ]
+    },
+    "56:0xc315e5ca6c58fbb321401c7c6b223dcc1c8b14a2": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T01:20:10.491Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0xc315e5ca6c58fbb321401c7c6b223dcc1c8b14a2"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "BAOSx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Baosheng Media xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "BAOS"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Baosheng Media"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0xc315e5ca6c58fbb321401c7c6b223dcc1c8b14a2"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/BAOSx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0xc315e5ca6c58fbb321401c7c6b223dcc1c8b14a2",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "BAOSx",
+            "tokenName": "Baosheng Media xStock",
+            "underlyingTicker": "BAOS",
+            "companyName": "Baosheng Media",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0xc315e5ca6c58fbb321401c7c6b223dcc1c8b14a2",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/BAOSx"
+          }
+        }
+      ]
     }
   }
 }

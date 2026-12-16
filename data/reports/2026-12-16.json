@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:19:08.968Z",
+  "baseline": {
+    "since": "2026-12-14T22:51:24.647Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-14"
+  },
+  "catalogSnapshotAt": "2026-12-08T16:51:41.375Z",
+  "bstockSource": "binance_rwa",
+  "headline": "2 new tokens, 10 halted, 1 resumed.",
+  "summary": {
+    "added": 2,
+    "removed": 0,
+    "changed": 0,
+    "halts": 11,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1440,
+        "added": 2,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 20,
+      "removed": 0,
+      "changed": 0,
+      "halts": 11
+    }
+  },
+  "added": [
+    {
+      "provider": "xstock",
+      "address": "0x716e60e6c3daf2bf6d13a2e3d25d3409a22f1ad3",
+      "symbol": "GNTXx",
+      "ticker": "GNTX",
+      "name": "Gentex xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "GNTXx",
+        "name": "Gentex xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x9030b27525e8eddb2ace47340a11c1f5b9bb77d7",
+      "symbol": "SWx",
+      "ticker": "SW",
+      "name": "Smurfit WestRock xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "SWx",
+        "name": "Smurfit WestRock xStock"
+      }
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0x2a78b1e0f391c8a2cc7ac092bca2dada939384dc",
+      "symbol": "AIGx",
+      "ticker": "AIG",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xac5519f77355d2bb74480edad5b9832e8d31ebcf",
+      "symbol": "CHADx",
+      "ticker": "CHAD",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x1fc9ecc975c1cc50a372634a5039f4f3b4180ac5",
+      "symbol": "CPTx",
+      "ticker": "CPT",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xb07f6ed1496aa9bb751dc3cb901328dc08a64ac4",
+      "symbol": "DISx",
+      "ticker": "DIS",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xde916b8089cbd5e52551bd933c3ea2ea5c903465",
+      "symbol": "ICEx",
+      "ticker": "ICE",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x54fefa2838f7dc972b1a08b41a48328875c84abc",
+      "symbol": "PLDx",
+      "ticker": "PLD",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x7c7445a40926152b8d24abdb9020e219d3d3380a",
+      "symbol": "SATAx",
+      "ticker": "SATA",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x1aad217b8f78dba5e6693460e8470f8b1a3977f3",
+      "symbol": "STRCx",
+      "ticker": "STRC",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xe7c7f0422ed5419608e7a95970d9d2462b591b65",
+      "symbol": "TROWx",
+      "ticker": "TROW",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xc7866e01c8a929b5dd5a1e67512b2d27faa4d121",
+      "symbol": "VICIx",
+      "ticker": "VICI",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x7ab6c97f65e4227adc5090bd31a376d1f36f39fa",
+      "symbol": "VSTx",
+      "ticker": "VST",
+      "halted": false
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
