@@ -11794,7 +11794,7 @@
   }
  },
  "observation": {
-  "observedAt": "2026-12-16T01:19:08.968Z",
+  "observedAt": "2026-12-16T16:03:32.422Z",
   "source": "upstream",
   "ondo": {
    "0x02d608506ca0048d0d991a11f1e7fb8cad1e44f8": {
@@ -14439,16 +14439,16 @@
     "name": "ProShares UltraPro Short QQQ xStock",
     "halted": false
    },
-   "0x4b1e8e2e9256cb35b5fe59fa63ae0f0fdc2b9b72": {
-    "symbol": "SPXCx",
-    "ticker": "SPXC",
-    "name": "SPX Technologies xStock",
-    "halted": false
-   },
    "0x6fe11d98a4518a7d40c1b6f240d201ffdfe41aa3": {
     "symbol": "PBx",
     "ticker": "PB",
     "name": "Prosperity Bancshares xStock",
+    "halted": false
+   },
+   "0x4b1e8e2e9256cb35b5fe59fa63ae0f0fdc2b9b72": {
+    "symbol": "SPXCx",
+    "ticker": "SPXC",
+    "name": "SPX Technologies xStock",
     "halted": false
    },
    "0x24df90239fc5ff49e5409f2eac3d902e6685071c": {
@@ -14815,7 +14815,7 @@
     "symbol": "CHADx",
     "ticker": "CHAD",
     "name": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred xStock",
-    "halted": true
+    "halted": false
    },
    "0x5e4685d140d454820cdcb23312e1ec7043a25361": {
     "symbol": "LCIDx",
@@ -15369,16 +15369,16 @@
     "name": "SLM xStock",
     "halted": false
    },
-   "0x716e60e6c3daf2bf6d13a2e3d25d3409a22f1ad3": {
-    "symbol": "GNTXx",
-    "ticker": "GNTX",
-    "name": "Gentex xStock",
-    "halted": false
-   },
    "0x2018e0a021d03501f7aebf092145a349d2c71b1d": {
     "symbol": "LPXx",
     "ticker": "LPX",
     "name": "Louisiana-Pacific xStock",
+    "halted": false
+   },
+   "0x716e60e6c3daf2bf6d13a2e3d25d3409a22f1ad3": {
+    "symbol": "GNTXx",
+    "ticker": "GNTX",
+    "name": "Gentex xStock",
     "halted": false
    },
    "0xad7ce25a80127278349b599fd32e5a1ce00d3816": {
@@ -16749,16 +16749,16 @@
     "name": "Domino's Pizza xStock",
     "halted": false
    },
-   "0x51494064481cba017ba920bf1058933e7c6a1bb4": {
-    "symbol": "HRLx",
-    "ticker": "HRL",
-    "name": "Hormel Foods xStock",
-    "halted": false
-   },
    "0x2efc8e610632cf9c483be6628f674a3d08d37a7f": {
     "symbol": "KTOSx",
     "ticker": "KTOS",
     "name": "Kratos Defense & Security Solutions xStock",
+    "halted": false
+   },
+   "0x51494064481cba017ba920bf1058933e7c6a1bb4": {
+    "symbol": "HRLx",
+    "ticker": "HRL",
+    "name": "Hormel Foods xStock",
     "halted": false
    },
    "0x665c220ecd70f390a61cb5149336461438c2827c": {
@@ -19147,7 +19147,7 @@
     "symbol": "CPTx",
     "ticker": "CPT",
     "name": "Camden Property Trust xStock",
-    "halted": true
+    "halted": false
    },
    "0x7e9d62b888f808182347eb734f3d1d252d595aa5": {
     "symbol": "TYLx",
@@ -19957,7 +19957,7 @@
     "symbol": "TROWx",
     "ticker": "TROW",
     "name": "T. Rowe Price xStock",
-    "halted": true
+    "halted": false
    },
    "0x4ba21679bd21a09141cc1dcf53f2ae4be8cd3203": {
     "symbol": "WCCx",
@@ -20499,6 +20499,12 @@
     "name": "MSCI xStock",
     "halted": false
    },
+   "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff": {
+    "symbol": "CBOEx",
+    "ticker": "CBOE",
+    "name": "Cboe Global Markets xStock",
+    "halted": false
+   },
    "0x920ecdf6cb715424ff6bd609744721e4a6bac0b3": {
     "symbol": "KVUEx",
     "ticker": "KVUE",
@@ -20563,7 +20569,7 @@
     "symbol": "VICIx",
     "ticker": "VICI",
     "name": "VICI Properties xStock",
-    "halted": true
+    "halted": false
    },
    "0xad0772bf1f744e58bd2d65c5aa5e9681b924d052": {
     "symbol": "FANGx",
@@ -20947,7 +20953,7 @@
     "symbol": "AIGx",
     "ticker": "AIG",
     "name": "American International xStock",
-    "halted": true
+    "halted": false
    },
    "0x24ddc68f76b8ffe95dd1f4763aed201a44a846d9": {
     "symbol": "RSGx",
@@ -21319,7 +21325,7 @@
     "symbol": "ICEx",
     "ticker": "ICE",
     "name": "Intercontinental Exchange xStock",
-    "halted": true
+    "halted": false
    },
    "0x40bf69f64ee34a535568be85e80e126c4282ecf3": {
     "symbol": "CIx",
@@ -21571,7 +21577,7 @@
     "symbol": "PLDx",
     "ticker": "PLD",
     "name": "Prologis xStock",
-    "halted": true
+    "halted": false
    },
    "0x391470973adbbbab50ec69be24918ce6b84399d8": {
     "symbol": "LOWx",
@@ -21589,7 +21595,7 @@
     "symbol": "DISx",
     "ticker": "DIS",
     "name": "The Walt Disney xStock",
-    "halted": true
+    "halted": false
    },
    "0xdc12f19af085310e952e0a03b173faacddead8c2": {
     "symbol": "GLWx",
@@ -21745,7 +21751,7 @@
     "symbol": "SATAx",
     "ticker": "SATA",
     "name": "Strive, Inc. Series A Preferred xStock",
-    "halted": true
+    "halted": false
    },
    "0x7b14968d19a6c051d6613716ea71f2dade46db9c": {
     "symbol": "SOXXx",
@@ -22129,7 +22135,7 @@
     "symbol": "STRCx",
     "ticker": "STRC",
     "name": "Strategy PP Variable xStock",
-    "halted": true
+    "halted": false
    },
    "0x6d5edeebbc6a4099eb8bb289eb3b80d799f7b28c": {
     "symbol": "VTx",
@@ -22811,235 +22817,235 @@
    }
   },
   "bstock": {
-   "0x4684d9887fc1c71cba7bab8e88835cec217eb598": {
-    "symbol": "ORCLB",
-    "ticker": "ORCL",
-    "name": "Oracle (bStocks)"
-   },
-   "0xd721c192d612db77621df57a9fab38418033c02e": {
-    "symbol": "QNTB",
-    "ticker": "QNT",
-    "name": "Quantinuum (bStocks)"
-   },
    "0xe81c6bb0266cd68b4f17278531dd03ea1f12da4e": {
     "symbol": "CBRSB",
     "ticker": "CBRS",
     "name": "Cerebras (bStocks)"
    },
-   "0x33e7317e17838fee56b10fe8d0b9ca6ca3090c95": {
-    "symbol": "CRWVB",
-    "ticker": "CRWV",
-    "name": "CoreWeave (bStocks)"
-   },
-   "0xd42a79ebb7f527f40faecd196ffb47ad5e8d6f8c": {
-    "symbol": "ARMB",
-    "ticker": "ARM",
-    "name": "ARM (bStocks)"
-   },
-   "0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1": {
-    "symbol": "SPCXB",
-    "ticker": "SPCX",
-    "name": "SpaceX (bStocks)"
-   },
-   "0x64748bea17b6d19e242adf20425de2440c656142": {
-    "symbol": "LITEB",
-    "ticker": "LITE",
-    "name": "Lumentum (bStocks)"
-   },
-   "0x75fd4cf6f8392e41e70391d60c90c0d5211603a1": {
-    "symbol": "AMDB",
-    "ticker": "AMD",
-    "name": "Advanced Micro Devices (bStocks)"
-   },
-   "0x5b1910eaad6450e50f816082aa078c41f10c292f": {
-    "symbol": "TSLAB",
-    "ticker": "TSLA",
-    "name": "Tesla (bStocks)"
-   },
-   "0x0ca5d51d0277bd006fd9607d3e560785ebad8222": {
-    "symbol": "PLTRB",
-    "ticker": "PLTR",
-    "name": "Palantir (bStocks)"
-   },
-   "0x0bb3fa77e0809f42948e435f04883c25415e8263": {
-    "symbol": "MUUB",
-    "ticker": "MUU",
-    "name": "Direxion MU Bull 2X ETF (bStocks)"
-   },
-   "0xcdf2f3e0fa43c47a6662a91c9e4a7c5f69762699": {
-    "symbol": "MUB",
-    "ticker": "MU",
-    "name": "Micron Technology (bStocks)"
-   },
-   "0x16cd4fe7e8880ecc3ba222795229e20489fc2c76": {
-    "symbol": "MRVLB",
-    "ticker": "MRVL",
-    "name": "Marvell Technology (bStocks)"
-   },
-   "0xe256bc2a4f5297f8ba6f043f180a46300ecbcbb1": {
-    "symbol": "NBISB",
-    "ticker": "NBIS",
-    "name": "Nebius (bStocks)"
-   },
-   "0x76682c454467b3a1150ad8b6a92fc5ee2c21d7ed": {
-    "symbol": "AVGOB",
-    "ticker": "AVGO",
-    "name": "Broadcom (bStocks)"
-   },
-   "0x7425889fe94f9d693e8daefe88bcced6acfef4c0": {
-    "symbol": "METAB",
-    "ticker": "META",
-    "name": "Meta (bStocks)"
-   },
-   "0xc8da12cbcce7c45180692a6420b0076e03a5179a": {
-    "symbol": "RKLBB",
-    "ticker": "RKLB",
-    "name": "Rocket Lab (bStocks)"
-   },
-   "0x7c26a12f20507e2cee22ceebed9e88fda47f866c": {
-    "symbol": "MVLLB",
-    "ticker": "MVLL",
-    "name": "GraniteShares 2X Long MRVL ETF (bStocks)"
-   },
-   "0x7c4d7a180d737dd5a70d8065a90e6746a69c37ea": {
-    "symbol": "NOKB",
-    "ticker": "NOK",
-    "name": "Nokia (bStocks)"
-   },
-   "0x205812cdbed920aff76c6580abd681a46d11efc7": {
-    "symbol": "QQQB",
-    "ticker": "QQQ",
-    "name": "Invesco QQQ Trust (bStocks)"
-   },
-   "0xebe29695f8047c13d36e7a790ca8c1b239ffad1c": {
-    "symbol": "WDCB",
-    "ticker": "WDC",
-    "name": "Western Digital (bStocks)"
-   },
-   "0xe614e2fc6c787035ff51f452e8e826bfd32d5283": {
-    "symbol": "INTCB",
-    "ticker": "INTC",
-    "name": "Intel (bStocks)"
-   },
-   "0xab78b89b5bb00236be0b4b20704cbfa04efc711c": {
-    "symbol": "TSMB",
-    "ticker": "TSM",
-    "name": "TSMC (bStocks)"
-   },
-   "0x7138b48df7d98d7e3cc221bfe7192d0a178182d8": {
-    "symbol": "SPYB",
-    "ticker": "SPY",
-    "name": "SPY (bStocks)"
-   },
-   "0x80106cb3ead06659a5ad19df39d9b4733863b9b0": {
-    "symbol": "MSFTB",
-    "ticker": "MSFT",
-    "name": "Microsoft (bStocks)"
-   },
-   "0x93862d63fd9fd488b1328e9b47717d75e994a84b": {
-    "symbol": "DRAMB",
-    "ticker": "DRAM",
-    "name": "Roundhill Memory ETF (bStocks)"
-   },
-   "0x5f7a56e877b9130608bf8be962621011182fefe1": {
-    "symbol": "QCOMB",
-    "ticker": "QCOM",
-    "name": "Qualcomm (bStocks)"
-   },
-   "0xfa273b076feb8c0fb34e554ae341082323d016a3": {
-    "symbol": "IBMB",
-    "ticker": "IBM",
-    "name": "IBM (bStocks)"
-   },
-   "0x3f53de71c126bdabae20f9cd64848d317f6c3238": {
-    "symbol": "GOOGLB",
-    "ticker": "GOOGL",
-    "name": "Alphabet (bStocks)"
-   },
-   "0x740e075cbbea22a082b9d6679e65e82767875b6a": {
-    "symbol": "GLWB",
-    "ticker": "GLW",
-    "name": "Corning (bStocks)"
-   },
-   "0x4ef9d3062c7f6eba4aae4990c5036598c6eff4ec": {
-    "symbol": "BABAB",
-    "ticker": "BABA",
-    "name": "Alibaba (bStocks)"
-   },
-   "0x0735d9904b7e34e6fe39b0f66e00c111b3f2b681": {
-    "symbol": "INTWB",
-    "ticker": "INTW",
-    "name": "GraniteShares 2X Long INTC ETF (bStocks)"
-   },
-   "0xca750ef65f295bbecd685abf54e82caf297bdb61": {
-    "symbol": "SKHYB",
-    "ticker": "SKHY",
-    "name": "SK Hynix (bStocks)"
-   },
-   "0x462b5f13b7c7748279358962925c5de83bb9e598": {
-    "symbol": "TQQQB",
-    "ticker": "TQQQ",
-    "name": "ProShares UltraPro QQQ (bStocks)"
-   },
-   "0xe87afb3076aeb0f9b14e368de8145ae6a2826a14": {
-    "symbol": "MSTRB",
-    "ticker": "MSTR",
-    "name": "Strategy (bStocks)"
-   },
-   "0x9bdc8b470dbf89dbcb123587c6f5e49cca3463be": {
-    "symbol": "AXTIB",
-    "ticker": "AXTI",
-    "name": "AXT (bStocks)"
+   "0x9e82e3da8f1115b73d24bb24113ab836ffdab6b6": {
+    "symbol": "SNXXB",
+    "ticker": "SNXX",
+    "name": "Tradr 2X Long SNDK ETF (bStocks)"
    },
    "0xd97d097a89113fa59b76c572e5b2eb647e8eefaf": {
     "symbol": "SOXLB",
     "ticker": "SOXL",
     "name": "Semicon Bull 3X ETF (bStocks)"
    },
-   "0xa394dcea3fd3847fd793afbfd163e2e3858b7c65": {
-    "symbol": "HOODB",
-    "ticker": "HOOD",
-    "name": "Robinhood (bStocks)"
+   "0x75fd4cf6f8392e41e70391d60c90c0d5211603a1": {
+    "symbol": "AMDB",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices (bStocks)"
    },
-   "0x585bde7c54abb5ccd7791f923d6c2187635f3952": {
-    "symbol": "COINB",
-    "ticker": "COIN",
-    "name": "Coinbase (bStocks)"
+   "0xd42a79ebb7f527f40faecd196ffb47ad5e8d6f8c": {
+    "symbol": "ARMB",
+    "ticker": "ARM",
+    "name": "ARM (bStocks)"
    },
-   "0x02fca66c1d1afb4e2a7884261eb00f63598a7436": {
-    "symbol": "NVDAB",
-    "ticker": "NVDA",
-    "name": "NVIDIA (bStocks)"
+   "0x33e7317e17838fee56b10fe8d0b9ca6ca3090c95": {
+    "symbol": "CRWVB",
+    "ticker": "CRWV",
+    "name": "CoreWeave (bStocks)"
+   },
+   "0x9bdc8b470dbf89dbcb123587c6f5e49cca3463be": {
+    "symbol": "AXTIB",
+    "ticker": "AXTI",
+    "name": "AXT (bStocks)"
+   },
+   "0x0bb3fa77e0809f42948e435f04883c25415e8263": {
+    "symbol": "MUUB",
+    "ticker": "MUU",
+    "name": "Direxion MU Bull 2X ETF (bStocks)"
    },
    "0x3ee4df61bd4f867e349beae8bfe07bc31b4850fb": {
     "symbol": "SNDKB",
     "ticker": "SNDK",
     "name": "SanDisk (bStocks)"
    },
+   "0x5f7a56e877b9130608bf8be962621011182fefe1": {
+    "symbol": "QCOMB",
+    "ticker": "QCOM",
+    "name": "Qualcomm (bStocks)"
+   },
+   "0xab78b89b5bb00236be0b4b20704cbfa04efc711c": {
+    "symbol": "TSMB",
+    "ticker": "TSM",
+    "name": "TSMC (bStocks)"
+   },
+   "0x7c26a12f20507e2cee22ceebed9e88fda47f866c": {
+    "symbol": "MVLLB",
+    "ticker": "MVLL",
+    "name": "GraniteShares 2X Long MRVL ETF (bStocks)"
+   },
+   "0xca750ef65f295bbecd685abf54e82caf297bdb61": {
+    "symbol": "SKHYB",
+    "ticker": "SKHY",
+    "name": "SK Hynix (bStocks)"
+   },
+   "0xcdf2f3e0fa43c47a6662a91c9e4a7c5f69762699": {
+    "symbol": "MUB",
+    "ticker": "MU",
+    "name": "Micron Technology (bStocks)"
+   },
+   "0xfa273b076feb8c0fb34e554ae341082323d016a3": {
+    "symbol": "IBMB",
+    "ticker": "IBM",
+    "name": "IBM (bStocks)"
+   },
+   "0x740e075cbbea22a082b9d6679e65e82767875b6a": {
+    "symbol": "GLWB",
+    "ticker": "GLW",
+    "name": "Corning (bStocks)"
+   },
+   "0xebe29695f8047c13d36e7a790ca8c1b239ffad1c": {
+    "symbol": "WDCB",
+    "ticker": "WDC",
+    "name": "Western Digital (bStocks)"
+   },
+   "0x16cd4fe7e8880ecc3ba222795229e20489fc2c76": {
+    "symbol": "MRVLB",
+    "ticker": "MRVL",
+    "name": "Marvell Technology (bStocks)"
+   },
+   "0x93862d63fd9fd488b1328e9b47717d75e994a84b": {
+    "symbol": "DRAMB",
+    "ticker": "DRAM",
+    "name": "Roundhill Memory ETF (bStocks)"
+   },
+   "0x64748bea17b6d19e242adf20425de2440c656142": {
+    "symbol": "LITEB",
+    "ticker": "LITE",
+    "name": "Lumentum (bStocks)"
+   },
+   "0x4684d9887fc1c71cba7bab8e88835cec217eb598": {
+    "symbol": "ORCLB",
+    "ticker": "ORCL",
+    "name": "Oracle (bStocks)"
+   },
+   "0x76682c454467b3a1150ad8b6a92fc5ee2c21d7ed": {
+    "symbol": "AVGOB",
+    "ticker": "AVGO",
+    "name": "Broadcom (bStocks)"
+   },
+   "0x0ca5d51d0277bd006fd9607d3e560785ebad8222": {
+    "symbol": "PLTRB",
+    "ticker": "PLTR",
+    "name": "Palantir (bStocks)"
+   },
    "0x10343ef7da3301493d7ecb647d68a288c6c1db2f": {
     "symbol": "AAOIB",
     "ticker": "AAOI",
     "name": "Applied Optoelectronics (bStocks)"
    },
-   "0x80f3d493ebce97e343c53d29a137942416b4ffc0": {
-    "symbol": "CRCLB",
-    "ticker": "CRCL",
-    "name": "Circle Internet Group (bStocks)"
+   "0xe256bc2a4f5297f8ba6f043f180a46300ecbcbb1": {
+    "symbol": "NBISB",
+    "ticker": "NBIS",
+    "name": "Nebius (bStocks)"
    },
    "0xbe82f76637dba2c114c41df856c2c51e522e2cb8": {
     "symbol": "EWYB",
     "ticker": "EWY",
     "name": "iShares MSCI South Korea ETF (bStocks)"
    },
+   "0x205812cdbed920aff76c6580abd681a46d11efc7": {
+    "symbol": "QQQB",
+    "ticker": "QQQ",
+    "name": "Invesco QQQ Trust (bStocks)"
+   },
+   "0xe614e2fc6c787035ff51f452e8e826bfd32d5283": {
+    "symbol": "INTCB",
+    "ticker": "INTC",
+    "name": "Intel (bStocks)"
+   },
+   "0x7425889fe94f9d693e8daefe88bcced6acfef4c0": {
+    "symbol": "METAB",
+    "ticker": "META",
+    "name": "Meta (bStocks)"
+   },
+   "0x7138b48df7d98d7e3cc221bfe7192d0a178182d8": {
+    "symbol": "SPYB",
+    "ticker": "SPY",
+    "name": "SPY (bStocks)"
+   },
+   "0x7c4d7a180d737dd5a70d8065a90e6746a69c37ea": {
+    "symbol": "NOKB",
+    "ticker": "NOK",
+    "name": "Nokia (bStocks)"
+   },
    "0x1ffad32d69c5fead99f88c25ca0191edc3757636": {
     "symbol": "KORUB",
     "ticker": "KORU",
     "name": "South Korea Bull 3X ETF (bStocks)"
    },
-   "0x9e82e3da8f1115b73d24bb24113ab836ffdab6b6": {
-    "symbol": "SNXXB",
-    "ticker": "SNXX",
-    "name": "Tradr 2X Long SNDK ETF (bStocks)"
+   "0x0735d9904b7e34e6fe39b0f66e00c111b3f2b681": {
+    "symbol": "INTWB",
+    "ticker": "INTW",
+    "name": "GraniteShares 2X Long INTC ETF (bStocks)"
+   },
+   "0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1": {
+    "symbol": "SPCXB",
+    "ticker": "SPCX",
+    "name": "SpaceX (bStocks)"
+   },
+   "0x462b5f13b7c7748279358962925c5de83bb9e598": {
+    "symbol": "TQQQB",
+    "ticker": "TQQQ",
+    "name": "ProShares UltraPro QQQ (bStocks)"
+   },
+   "0x5b1910eaad6450e50f816082aa078c41f10c292f": {
+    "symbol": "TSLAB",
+    "ticker": "TSLA",
+    "name": "Tesla (bStocks)"
+   },
+   "0x4ef9d3062c7f6eba4aae4990c5036598c6eff4ec": {
+    "symbol": "BABAB",
+    "ticker": "BABA",
+    "name": "Alibaba (bStocks)"
+   },
+   "0x02fca66c1d1afb4e2a7884261eb00f63598a7436": {
+    "symbol": "NVDAB",
+    "ticker": "NVDA",
+    "name": "NVIDIA (bStocks)"
+   },
+   "0x3f53de71c126bdabae20f9cd64848d317f6c3238": {
+    "symbol": "GOOGLB",
+    "ticker": "GOOGL",
+    "name": "Alphabet (bStocks)"
+   },
+   "0x80106cb3ead06659a5ad19df39d9b4733863b9b0": {
+    "symbol": "MSFTB",
+    "ticker": "MSFT",
+    "name": "Microsoft (bStocks)"
+   },
+   "0xa394dcea3fd3847fd793afbfd163e2e3858b7c65": {
+    "symbol": "HOODB",
+    "ticker": "HOOD",
+    "name": "Robinhood (bStocks)"
+   },
+   "0x80f3d493ebce97e343c53d29a137942416b4ffc0": {
+    "symbol": "CRCLB",
+    "ticker": "CRCL",
+    "name": "Circle Internet Group (bStocks)"
+   },
+   "0x585bde7c54abb5ccd7791f923d6c2187635f3952": {
+    "symbol": "COINB",
+    "ticker": "COIN",
+    "name": "Coinbase (bStocks)"
+   },
+   "0xd721c192d612db77621df57a9fab38418033c02e": {
+    "symbol": "QNTB",
+    "ticker": "QNT",
+    "name": "Quantinuum (bStocks)"
+   },
+   "0xe87afb3076aeb0f9b14e368de8145ae6a2826a14": {
+    "symbol": "MSTRB",
+    "ticker": "MSTR",
+    "name": "Strategy (bStocks)"
+   },
+   "0xc8da12cbcce7c45180692a6420b0076e03a5179a": {
+    "symbol": "RKLBB",
+    "ticker": "RKLB",
+    "name": "Rocket Lab (bStocks)"
    }
   },
   "bstockSource": "binance_rwa",
@@ -23098,23 +23104,23 @@
    },
    "MUB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "CRCLB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "NVDAB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "SNDKB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "TSLAB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "SPCXB": {
     "status": "TRADING",
@@ -23122,7 +23128,7 @@
    },
    "AMDB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "EWYB": {
     "status": "TRADING",
@@ -23130,27 +23136,27 @@
    },
    "INTCB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "MSTRB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "LITEB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "METAB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "MSFTB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "PLTRB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "QQQB": {
     "status": "TRADING",
@@ -23158,11 +23164,11 @@
    },
    "CBRSB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "COINB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "DRAMB": {
     "status": "TRADING",
@@ -23170,19 +23176,19 @@
    },
    "GLWB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "GOOGLB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "NBISB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "QCOMB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "SOXLB": {
     "status": "TRADING",
@@ -23194,7 +23200,7 @@
    },
    "WDCB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "SKHYB": {
     "status": "TRADING",
@@ -23202,7 +23208,7 @@
    },
    "AAOIB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "ARMB": {
     "status": "TRADING",
@@ -23210,7 +23216,7 @@
    },
    "AVGOB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "BABAB": {
     "status": "TRADING",
@@ -23218,15 +23224,15 @@
    },
    "HOODB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "IBMB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "MRVLB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "NOKB": {
     "status": "TRADING",
@@ -23238,15 +23244,15 @@
    },
    "RKLBB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "AXTIB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "CRWVB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "INTWB": {
     "status": "TRADING",
@@ -23266,7 +23272,7 @@
    },
    "ORCLB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "QNTB": {
     "status": "TRADING",
@@ -23282,35 +23288,35 @@
    },
    "AAPLB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "AMATB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "AMZNB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "BEB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "DELLB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "FLNCB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "GSB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "PYPLB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "SMHB": {
     "status": "TRADING",
@@ -23322,59 +23328,59 @@
    },
    "ASMLB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "ASTSB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "BMNRB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "COHRB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "CRDOB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "IRENB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "NFLXB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "SMCIB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "USARB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "ALABB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "GMEB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "DJTB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "CRWDB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "MRNAB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "SQQQB": {
     "status": "TRADING",
@@ -23382,51 +23388,51 @@
    },
    "STXB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "CRMB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "HIMSB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "BNCB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "GPROB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "RDDTB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "AGPUB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "AMCB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "CYPHB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "ADBEB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "FWDIB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "HPEB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "PDDB": {
     "status": "TRADING",
@@ -23434,15 +23440,15 @@
    },
    "SHAZB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "WENB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "ZMB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "USDEB": {
     "status": "TRADING",
@@ -23454,23 +23460,23 @@
    },
    "LLYB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "JPMB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "BBB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "MDBB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "PENGB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "UVXYB": {
     "status": "TRADING",
@@ -23490,15 +23496,15 @@
    },
    "VSTB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "BRKBB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "APPB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "BSPB": {
     "status": "TRADING",
@@ -23506,7 +23512,7 @@
    },
    "GEVB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "SKDDB": {
     "status": "TRADING",
@@ -23538,11 +23544,11 @@
    },
    "MELIB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "NUB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "ANTB": {
     "status": "TRADING",
@@ -23554,7 +23560,7 @@
    },
    "FRHCB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "IBITB": {
     "status": "TRADING",
@@ -23570,31 +23576,43 @@
    },
    "TTWOB": {
     "status": "TRADING",
-    "group": "43de22ae77"
+    "group": "7a37857eec"
    },
    "TENCENTB": {
     "status": "TRADING",
-    "group": "cff6c3248e"
+    "group": "4b023b6a46"
    },
    "MINIMAXB": {
     "status": "TRADING",
-    "group": "cff6c3248e"
+    "group": "4b023b6a46"
    },
    "ZHIPUB": {
     "status": "TRADING",
-    "group": "cff6c3248e"
+    "group": "4b023b6a46"
    },
    "XIAOMIB": {
     "status": "TRADING",
-    "group": "0b73524108"
+    "group": "6dafef00ea"
    },
    "ZHONGJIB": {
     "status": "TRADING",
-    "group": "0b73524108"
+    "group": "6dafef00ea"
    },
    "COSTB": {
     "status": "TRADING",
     "group": "7e2c30010c"
+   },
+   "BYDB": {
+    "status": "TRADING",
+    "group": "6dafef00ea"
+   },
+   "GIGADEVB": {
+    "status": "TRADING",
+    "group": "6dafef00ea"
+   },
+   "POPMARTB": {
+    "status": "TRADING",
+    "group": "6dafef00ea"
    }
   }
  }

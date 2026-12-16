@@ -189150,6 +189150,87 @@
           }
         }
       ]
+    },
+    "56:0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff": {
+      "entries": [
+        {
+          "version": 1,
+          "kind": "added",
+          "observedAt": "2026-12-16T16:04:21.048Z",
+          "sourceUrl": "https://docs.xstocks.fi/apis/openapi/assets/list_public_assets",
+          "reviewMethod": "Automated comparison of provider-published identities and BSC RPC name, symbol, and bytecode",
+          "changes": [
+            {
+              "field": "chainId",
+              "from": null,
+              "to": "56"
+            },
+            {
+              "field": "contractAddress",
+              "from": null,
+              "to": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff"
+            },
+            {
+              "field": "issuer",
+              "from": null,
+              "to": "Backed Assets (JE) Limited"
+            },
+            {
+              "field": "platformId",
+              "from": null,
+              "to": "xstock"
+            },
+            {
+              "field": "symbol",
+              "from": null,
+              "to": "CBOEx"
+            },
+            {
+              "field": "tokenName",
+              "from": null,
+              "to": "Cboe Global Markets xStock"
+            },
+            {
+              "field": "underlyingTicker",
+              "from": null,
+              "to": "CBOE"
+            },
+            {
+              "field": "companyName",
+              "from": null,
+              "to": "Cboe Global Markets"
+            },
+            {
+              "field": "assetType",
+              "from": null,
+              "to": "Stock"
+            },
+            {
+              "field": "explorerUrl",
+              "from": null,
+              "to": "https://bscscan.com/token/0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff"
+            },
+            {
+              "field": "issuerAssetUrl",
+              "from": null,
+              "to": "https://api.xstocks.fi/api/v2/public/assets/CBOEx"
+            }
+          ],
+          "snapshot": {
+            "chainId": "56",
+            "contractAddress": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+            "issuer": "Backed Assets (JE) Limited",
+            "platformId": "xstock",
+            "symbol": "CBOEx",
+            "tokenName": "Cboe Global Markets xStock",
+            "underlyingTicker": "CBOE",
+            "companyName": "Cboe Global Markets",
+            "assetType": "Stock",
+            "explorerUrl": "https://bscscan.com/token/0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+            "issuerAssetUrl": "https://api.xstocks.fi/api/v2/public/assets/CBOEx"
+          }
+        }
+      ]
     }
   }
 }
