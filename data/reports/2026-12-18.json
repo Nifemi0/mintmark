@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T11:25:56.407Z",
+  "baseline": {
+    "since": "2026-12-17T11:44:42.782Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-17"
+  },
+  "catalogSnapshotAt": "2026-12-17T11:45:45.532Z",
+  "bstockSource": "binance_rwa",
+  "headline": "7 halted.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 7,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1441,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 7
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0x44314de3e69fd4c99fb638816b58ed2a85d466d9",
+      "symbol": "FLBLx",
+      "ticker": "FLBL",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x16b8fef54489a0beb2cf09f6f16e4cd31aee195a",
+      "symbol": "FLQMx",
+      "ticker": "FLQM",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x7e8c89a9b9b85029cab43280aabbed600d7e8d36",
+      "symbol": "FSMLx",
+      "ticker": "FSML",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x35b8bbd1eb42bb2b5b4894d0fe87b2812442e186",
+      "symbol": "IQMx",
+      "ticker": "IQM",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x2dafa4732c8c1b25701a33b05f10f437f9599326",
+      "symbol": "SGOVx",
+      "ticker": "SGOV",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x15ed7af704c569b0d0908b3df73128700e68551d",
+      "symbol": "URNMx",
+      "ticker": "URNM",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x368192fec58e3150600a1409c631c77f45745bec",
+      "symbol": "USPXx",
+      "ticker": "USPX",
+      "halted": true
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
