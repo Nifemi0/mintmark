@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T10:51:02.316Z",
+  "baseline": {
+    "since": "2026-12-18T11:25:56.407Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-18"
+  },
+  "catalogSnapshotAt": "2026-12-18T11:26:49.234Z",
+  "bstockSource": "binance_rwa",
+  "headline": "13 new tokens, 10 halted, 4 resumed.",
+  "summary": {
+    "added": 13,
+    "removed": 0,
+    "changed": 0,
+    "halts": 14,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1454,
+        "added": 13,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 13,
+      "removed": 0,
+      "changed": 0,
+      "halts": 14
+    }
+  },
+  "added": [
+    {
+      "provider": "xstock",
+      "address": "0xfe085d66e625d278ec5d62e2eb734adc13e3208f",
+      "symbol": "ALLEx",
+      "ticker": "ALLE",
+      "name": "Allegion xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "ALLEx",
+        "name": "Allegion xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x0302ff42e0f5d796c1ca471afd7765aa55270777",
+      "symbol": "AMCRx",
+      "ticker": "AMCR",
+      "name": "Amcor xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "AMCRx",
+        "name": "Amcor xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x7ffd6a0ed79c13b895b6d65597384d0ab658d30c",
+      "symbol": "APTVx",
+      "ticker": "APTV",
+      "name": "Aptiv xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "APTVx",
+        "name": "Aptiv xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x4682d6df3f1e29476ac04e6a28c6f40df6bdd35c",
+      "symbol": "BABAx",
+      "ticker": "BABA",
+      "name": "Alibaba xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "BABAx",
+        "name": "Alibaba xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x698333365809e24bb32ed0538d75ce0f92025609",
+      "symbol": "BBx",
+      "ticker": "BB",
+      "name": "BlackBerry xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "BBx",
+        "name": "BlackBerry xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0xce9f98be10da8a26c116f628470966bc5a8252b4",
+      "symbol": "CARTx",
+      "ticker": "CART",
+      "name": "Maplebear xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "CARTx",
+        "name": "Maplebear xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x66f3131510020c1da32488f69719453fc6989c50",
+      "symbol": "ESTCx",
+      "ticker": "ESTC",
+      "name": "Elastic xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "ESTCx",
+        "name": "Elastic xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x9aea12ba3b06ae69e16029db34c78c71ecc9405e",
+      "symbol": "EWZx",
+      "ticker": "EWZ",
+      "name": "iShares MSCI Brazil ETF xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "EWZx",
+        "name": "iShares MSCI Brazil ETF xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0xf18a36fd35b0f67e86d6a108e8244e6656cb395f",
+      "symbol": "NTESx",
+      "ticker": "NTES",
+      "name": "NetEase xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "NTESx",
+        "name": "NetEase xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0xd06cd5ba515f09a1c0feafed0c8018ca840aa075",
+      "symbol": "RBCx",
+      "ticker": "RBC",
+      "name": "RBC Bearings xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "RBCx",
+        "name": "RBC Bearings xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x3f3ef0f4cb33393b4bf3d573a5bea38062d0e66e",
+      "symbol": "TKOx",
+      "ticker": "TKO",
+      "name": "TKO xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "TKOx",
+        "name": "TKO xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0xdf463b20b66504499d9ce23b6814c5d2b124320e",
+      "symbol": "TREXx",
+      "ticker": "TREX",
+      "name": "Trex xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "TREXx",
+        "name": "Trex xStock"
+      }
+    },
+    {
+      "provider": "xstock",
+      "address": "0x3e6b1a73507d8154dcfe467c1b643b7593ef0eba",
+      "symbol": "UVXYx",
+      "ticker": "UVXY",
+      "name": "ProShares Ultra VIX Short-Term Futures ETF xStock",
+      "halted": false,
+      "onchain": {
+        "state": "checked",
+        "symbol": "UVXYx",
+        "name": "ProShares Ultra VIX Short-Term Futures ETF xStock"
+      }
+    }
+  ],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0xae6d61508125bc541e367a6a8b1f594ecc42f557",
+      "symbol": "FEZx",
+      "ticker": "FEZ",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x44314de3e69fd4c99fb638816b58ed2a85d466d9",
+      "symbol": "FLBLx",
+      "ticker": "FLBL",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x16b8fef54489a0beb2cf09f6f16e4cd31aee195a",
+      "symbol": "FLQMx",
+      "ticker": "FLQM",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x7e8c89a9b9b85029cab43280aabbed600d7e8d36",
+      "symbol": "FSMLx",
+      "ticker": "FSML",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3",
+      "symbol": "GDXx",
+      "ticker": "GDX",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x06a0138f8c3e5110fd98e34a4473fb08f1304b87",
+      "symbol": "MOOx",
+      "ticker": "MOO",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x238c2306b77a0c33ff609e72f89bf7e1323a9999",
+      "symbol": "NLRx",
+      "ticker": "NLR",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xa753a7395cae905cd615da0b82a53e0560f250af",
+      "symbol": "QQQx",
+      "ticker": "QQQ",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x2dafa4732c8c1b25701a33b05f10f437f9599326",
+      "symbol": "SGOVx",
+      "ticker": "SGOV",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x8d512a03600981b8e86556fd5c0fbdd726fe1821",
+      "symbol": "SMHx",
+      "ticker": "SMH",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x4cbf89ed7bb30b8a860fa86d3c96e9c72931299b",
+      "symbol": "TBLLx",
+      "ticker": "TBLL",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xc1ccf97dcd79e0edeaeb5cd80416ac243a4fbe52",
+      "symbol": "XBIx",
+      "ticker": "XBI",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x6f75ac3b1b6fbe8bb5f948e25af03620f26ae838",
+      "symbol": "XLEx",
+      "ticker": "XLE",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x6b9cca56e783d1345785e4aa1188bbd673e911a2",
+      "symbol": "XOPx",
+      "ticker": "XOP",
+      "halted": true
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}

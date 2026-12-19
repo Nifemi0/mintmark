@@ -2,6 +2,19 @@
   "schemaVersion": 1,
   "reports": [
     {
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T10:51:02.316Z",
+      "headline": "13 new tokens, 10 halted, 4 resumed.",
+      "summary": {
+        "added": 13,
+        "removed": 0,
+        "changed": 0,
+        "halts": 14,
+        "spot": 0,
+        "bstockCandidates": 0
+      }
+    },
+    {
       "date": "2026-12-18",
       "generatedAt": "2026-12-18T11:25:56.407Z",
       "headline": "7 halted.",
