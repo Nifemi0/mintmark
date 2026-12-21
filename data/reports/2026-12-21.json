@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T13:08:39.870Z",
+  "baseline": {
+    "since": "2026-12-20T10:54:39.462Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-20"
+  },
+  "catalogSnapshotAt": "2026-12-20T10:55:23.272Z",
+  "bstockSource": "binance_rwa",
+  "headline": "6 resumed.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 6,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1454,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 6
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3",
+      "symbol": "GDXx",
+      "ticker": "GDX",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x06a0138f8c3e5110fd98e34a4473fb08f1304b87",
+      "symbol": "MOOx",
+      "ticker": "MOO",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x238c2306b77a0c33ff609e72f89bf7e1323a9999",
+      "symbol": "NLRx",
+      "ticker": "NLR",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xa753a7395cae905cd615da0b82a53e0560f250af",
+      "symbol": "QQQx",
+      "ticker": "QQQ",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x8d512a03600981b8e86556fd5c0fbdd726fe1821",
+      "symbol": "SMHx",
+      "ticker": "SMH",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x4cbf89ed7bb30b8a860fa86d3c96e9c72931299b",
+      "symbol": "TBLLx",
+      "ticker": "TBLL",
+      "halted": false
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
