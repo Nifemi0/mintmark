@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T12:25:31.292Z",
+  "baseline": {
+    "since": "2026-12-22T12:46:55.621Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-22"
+  },
+  "catalogSnapshotAt": "2026-12-22T12:47:27.817Z",
+  "bstockSource": "binance_rwa",
+  "headline": "4 resumed.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 4,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1454,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 4
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+      "symbol": "JAAAx",
+      "ticker": "JAAA",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x53ee7f58cf031ea4d897fdfcdafad124b3160689",
+      "symbol": "SOXLx",
+      "ticker": "SOXL",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x0782a5fae365eba67a6f6b688e415211c618f8d4",
+      "symbol": "SOXSx",
+      "ticker": "SOXS",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xc1ccf97dcd79e0edeaeb5cd80416ac243a4fbe52",
+      "symbol": "XBIx",
+      "ticker": "XBI",
+      "halted": false
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
