@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T12:34:15.779Z",
+  "baseline": {
+    "since": "2026-12-23T12:25:31.292Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-23"
+  },
+  "catalogSnapshotAt": "2026-12-23T12:26:01.587Z",
+  "bstockSource": "binance_rwa",
+  "headline": "13 resumed.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 13,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1454,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 13
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0xb23767492d0ca6dc7221cbea45689a0410f388c4",
+      "symbol": "AXPx",
+      "ticker": "AXP",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xe538565a52d21a8eee875954ce226e4d3df875e7",
+      "symbol": "CBSHx",
+      "ticker": "CBSH",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xe75aff5123d9de91a1c27167c6c01b1f5b1eab14",
+      "symbol": "ENHAx",
+      "ticker": "ENHA",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x35b8bbd1eb42bb2b5b4894d0fe87b2812442e186",
+      "symbol": "IQMx",
+      "ticker": "IQM",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xfe9e8fcd0990c9170254fe1d3c28f5cd730cd03b",
+      "symbol": "KORUx",
+      "ticker": "KORU",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xeffb95e636d05af4cd4464428ca9e874baedc750",
+      "symbol": "KPTIx",
+      "ticker": "KPTI",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x920ecdf6cb715424ff6bd609744721e4a6bac0b3",
+      "symbol": "KVUEx",
+      "ticker": "KVUE",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xa39c7a49348752e0748e95c05a09eccae7126f8c",
+      "symbol": "PLCEx",
+      "ticker": "PLCE",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xd2f2243031c07d20faaee3a4f67adc355e1e14c7",
+      "symbol": "TMFx",
+      "ticker": "TMF",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x9cbbf0c7bfbfe4c1daa646ad1ec306ab9f46ac98",
+      "symbol": "TSLLx",
+      "ticker": "TSLL",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x75639ae3a05079873d7189dcbdbc455898cae904",
+      "symbol": "Tx",
+      "ticker": "T",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x15ed7af704c569b0d0908b3df73128700e68551d",
+      "symbol": "URNMx",
+      "ticker": "URNM",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x368192fec58e3150600a1409c631c77f45745bec",
+      "symbol": "USPXx",
+      "ticker": "USPX",
+      "halted": false
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
