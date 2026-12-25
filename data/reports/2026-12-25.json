@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T12:20:16.601Z",
+  "baseline": {
+    "since": "2026-12-24T12:34:15.779Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-24"
+  },
+  "catalogSnapshotAt": "2026-12-24T12:35:04.633Z",
+  "bstockSource": "binance_rwa",
+  "headline": "4 halted.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 4,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1454,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 4
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0x89bab39d627a9e34f0dc782c53457e80ee8fb9d9",
+      "symbol": "COPXx",
+      "ticker": "COPX",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xfe7b11d43cfd9fd6010f1b3f9cc86e5bcdb2bc78",
+      "symbol": "DAXx",
+      "ticker": "DAX",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x4ef07a41093ace58af54ca91346477553d686033",
+      "symbol": "SHLDx",
+      "ticker": "SHLD",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xa96d03fe2479febc69535366933ea053d5acf9dd",
+      "symbol": "YLDEx",
+      "ticker": "YLDE",
+      "halted": true
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
