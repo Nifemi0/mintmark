@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T13:39:05.468Z",
+  "baseline": {
+    "since": "2026-12-28T14:29:01.505Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-28"
+  },
+  "catalogSnapshotAt": "2026-12-28T14:29:41.290Z",
+  "bstockSource": "binance_rwa",
+  "headline": "3 halted, 6 resumed.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 9,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1454,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 9
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0xf758e87ca18824b767aa4f3ed58c188d3babe428",
+      "symbol": "BANKCx",
+      "ticker": "3988",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x0024af2ca56e822ad487c0bedc52a82028a55f86",
+      "symbol": "MEITx",
+      "ticker": "3690",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x8fa39ff32b316e2296630aa05bdd6a4a2e4b7598",
+      "symbol": "MIXUx",
+      "ticker": "2097",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x485012aebb4827b01cf307a055406c90f3ce19e5",
+      "symbol": "MUUx",
+      "ticker": "MUU",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x3a0a47a9c2713a7049d1052cc8ebd39c41570580",
+      "symbol": "POPMTx",
+      "ticker": "9992",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x8d512a03600981b8e86556fd5c0fbdd726fe1821",
+      "symbol": "SMHx",
+      "ticker": "SMH",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42",
+      "symbol": "TCENTx",
+      "ticker": "700",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x9cbbf0c7bfbfe4c1daa646ad1ec306ab9f46ac98",
+      "symbol": "TSLLx",
+      "ticker": "TSLL",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xfb4f81f511b40b80996062032260a539e60adfc0",
+      "symbol": "XIAOx",
+      "ticker": "1810",
+      "halted": false
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
