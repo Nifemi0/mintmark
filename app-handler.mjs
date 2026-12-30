@@ -144,6 +144,7 @@ function directoryRecord(record) {
 }
 
 const staticFiles = new Map([
+  ['/og-image.png', ['og-image.png', 'image/png']],
   ['/', ['index.html', 'text/html; charset=utf-8']],
   ['/registry', ['registry.html', 'text/html; charset=utf-8']],
   ['/registry/', ['registry.html', 'text/html; charset=utf-8']],
