@@ -2,6 +2,19 @@
   "schemaVersion": 1,
   "reports": [
     {
+      "date": "2026-12-30",
+      "generatedAt": "2026-12-30T12:55:11.868Z",
+      "headline": "2 halted, 3 resumed.",
+      "summary": {
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "halts": 5,
+        "spot": 0,
+        "bstockCandidates": 0
+      }
+    },
+    {
       "date": "2026-12-29",
       "generatedAt": "2026-12-29T13:39:05.468Z",
       "headline": "3 halted, 6 resumed.",
