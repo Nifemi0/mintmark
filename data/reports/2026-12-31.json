@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T13:13:34.230Z",
+  "baseline": {
+    "since": "2026-12-30T12:55:11.868Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-30"
+  },
+  "catalogSnapshotAt": "2026-12-30T12:55:56.504Z",
+  "bstockSource": "binance_rwa",
+  "headline": "2 halted, 2 resumed.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 4,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1454,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 4
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0xfe7b11d43cfd9fd6010f1b3f9cc86e5bcdb2bc78",
+      "symbol": "DAXx",
+      "ticker": "DAX",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xf51565240e667176c532db4139386e6a6e506d99",
+      "symbol": "FAAAx",
+      "ticker": "FAAA",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+      "symbol": "JAAAx",
+      "ticker": "JAAA",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0xe49922893496b17ac12fdd7c74720a92010d889d",
+      "symbol": "JPSTx",
+      "ticker": "JPST",
+      "halted": true
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
