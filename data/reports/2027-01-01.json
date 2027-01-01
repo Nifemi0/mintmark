@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T13:44:45.216Z",
+  "baseline": {
+    "since": "2026-12-31T13:13:34.230Z",
+    "kind": "previous_report",
+    "previousReport": "2026-12-31"
+  },
+  "catalogSnapshotAt": "2026-12-31T13:14:16.377Z",
+  "bstockSource": "binance_rwa",
+  "headline": "2 halted, 2 resumed.",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "halts": 4,
+    "spot": 0,
+    "bstockCandidates": 0,
+    "byProvider": {
+      "ondo": {
+        "live": 474,
+        "added": 0,
+        "removed": 0
+      },
+      "bstock": {
+        "live": 46,
+        "added": 0,
+        "removed": 0
+      },
+      "xstock": {
+        "live": 1454,
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "pendingReview": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "halts": 4
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "halts": [
+    {
+      "provider": "xstock",
+      "address": "0x19e7151f809a9e44ad2ae5364f243eb4640d0b7b",
+      "symbol": "FLEXx",
+      "ticker": "FLEX",
+      "halted": true
+    },
+    {
+      "provider": "xstock",
+      "address": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+      "symbol": "JAAAx",
+      "ticker": "JAAA",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0xe49922893496b17ac12fdd7c74720a92010d889d",
+      "symbol": "JPSTx",
+      "ticker": "JPST",
+      "halted": false
+    },
+    {
+      "provider": "xstock",
+      "address": "0x5d84727ac561bd2d018aff53fd4999e01e107341",
+      "symbol": "KBRx",
+      "ticker": "KBR",
+      "halted": true
+    }
+  ],
+  "spot": [],
+  "bstockCandidates": [],
+  "productUpdates": []
+}
