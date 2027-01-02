@@ -2,6 +2,19 @@
   "schemaVersion": 1,
   "reports": [
     {
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-02T12:21:21.720Z",
+      "headline": "No upstream changes since the last report.",
+      "summary": {
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "halts": 0,
+        "spot": 0,
+        "bstockCandidates": 0
+      }
+    },
+    {
       "date": "2027-01-01",
       "generatedAt": "2027-01-01T13:44:45.216Z",
       "headline": "2 halted, 2 resumed.",
